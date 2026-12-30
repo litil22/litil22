@@ -14,7 +14,7 @@ Building practical open-source tools for software quality, data validation, glob
 | **[RenderGuard](https://github.com/litil22/RenderGuard)** | Video delivery QC, signal checks and subtitle bounds | [v0.1.0](https://github.com/litil22/RenderGuard/releases/tag/v0.1.0) · [CI](https://github.com/litil22/RenderGuard/actions) |
 | **[RepoReady](https://github.com/litil22/RepoReady)** | Repository readiness audits and structured CLI reports | [v0.2.0](https://github.com/litil22/RepoReady/releases/tag/v0.2.0) · [CI](https://github.com/litil22/RepoReady/actions) |
 | **[SubtitleLint](https://github.com/litil22/SubtitleLint)** | SRT structure, timing, overlap and readability checks | [v0.1.0](https://github.com/litil22/SubtitleLint/releases/tag/v0.1.0) · [CI](https://github.com/litil22/SubtitleLint/actions) |
-| **[TabularGuard](https://github.com/litil22/TabularGuard)** | CSV validation and spreadsheet formula risk reports | [CI](https://github.com/litil22/TabularGuard/actions) |
+| **[TabularGuard](https://github.com/litil22/TabularGuard)** | CSV validation and spreadsheet formula risk reports | [v0.1.0](https://github.com/litil22/TabularGuard/releases/tag/v0.1.0) · [CI](https://github.com/litil22/TabularGuard/actions) |
 | **[Hindi Short Script Helper](https://github.com/litil22/hindi-short-script-helper)** | Hindi/Hinglish narration timing and script checks | [CI](https://github.com/litil22/hindi-short-script-helper/actions) |
 
 ### Accepted upstream contributions
