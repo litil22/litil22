@@ -23,16 +23,16 @@ Building practical open-source tools for software quality, data validation, glob
 | :-- | :-- |
 | [JudgeSense #60](https://github.com/rohithreddybc/judgeSense/pull/60) | **Merged** — precise submission-directory diagnostics and regression tests |
 | [AGY Anti-Drift #15](https://github.com/UnknownObject777/agy-anti-drift/pull/15) | **Merged** — read-only telemetry reporting CLI with 40 tests |
+| [Lockfile Lint #256](https://github.com/lirantal/lockfile-lint/pull/256) | **Merged** — parser-selection error handling for in-memory lockfiles |
+| [Licenseye #34](https://github.com/lirantal/licenseye/pull/34) | **Merged** — deterministic CSV license-count exports |
 
 ### Selected work under review
 
 - [GSA-TTS DevCrew #121](https://github.com/GSA-TTS/devCrew_s1/pull/121) — RICE score input validation for the US GSA's open-source agent tooling.
 - [Mycel #91](https://github.com/MycelLayer/Mycel/pull/91) — tracked-label validation; the project's first community PR, with independently reproduced tests acknowledged by the maintainer.
 - [Video64 #25](https://github.com/ShaelRiley/v64/pull/25) — video-track duration fix; 160 JavaScript tests passed.
-- [Lockfile Lint #256](https://github.com/lirantal/lockfile-lint/pull/256) — parser selection errors for in-memory lockfiles.
 - [Apfel MCP #16](https://github.com/Arthur-Ficial/apfel-mcp/pull/16) — bounded offline manual-page lookup.
 - [Splat Studio #170](https://github.com/CodeByKeegan/splat-studio/pull/170) — ZIP64 viewer diagnostics and API regression.
-- [Licenseye #34](https://github.com/lirantal/licenseye/pull/34) — deterministic CSV license-count exports.
 
 Drafts: [Sunbird SERVE #326](https://github.com/Sunbird-Serve/sunbird-serve-ui/pull/326) (admin API error handling, manual QA pending) · [Bilingual Invoice Evals #6](https://github.com/hassan-IG/bilingual-invoice-evals/pull/6) · [WT-Leeks #27](https://github.com/pixtolero/wt-leeks/pull/27)
 
