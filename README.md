@@ -39,6 +39,8 @@ All five are MIT-licensed Python tools with install instructions, synthetic exam
 | [Licenseye #34](https://github.com/lirantal/licenseye/pull/34) | **Merged** — deterministic CSV license-count exports |
 | [CodeClone #76](https://github.com/Sanjays2402/codeclone/pull/76) | **Merged** — MinHash deduplication threshold correction, seven regressions and passing CI |
 
+| [Mycel #91](https://github.com/MycelLayer/Mycel/pull/91) | **Merged** — tracked-label validation, first community PR; seven tests independently verified by the maintainer |
+
 ### Selected work under review
 
 - [Sunbird SERVE #326](https://github.com/Sunbird-Serve/sunbird-serve-ui/pull/326) — admin error handling; 45 regression tests and six rendered browser failure/retry cases verified.
@@ -48,12 +50,12 @@ All five are MIT-licensed Python tools with install instructions, synthetic exam
 - [Cloudflare AI #713](https://github.com/cloudflare/ai/pull/713) — documented Workers AI error status mapping; 823 affected unit tests passed.
 - [Ansible Dispatcherd #235](https://github.com/ansible/dispatcherd/pull/235) — stale worker result handling; all nine fork CI jobs passed.
 - [GSA-TTS DevCrew #121](https://github.com/GSA-TTS/devCrew_s1/pull/121) — RICE score input validation for the US GSA's open-source agent tooling.
-- [Mycel #91](https://github.com/MycelLayer/Mycel/pull/91) — tracked-label validation; the project's first community PR, with independently reproduced tests acknowledged by the maintainer.
+- [Bilingual Invoice Evals #6](https://github.com/hassan-IG/bilingual-invoice-evals/pull/6) — synthetic bidirectional formatting regression tests; 22 exact-head tests and hosted CI passed, 24 tests with latest main.
 - [Video64 #25](https://github.com/ShaelRiley/v64/pull/25) — video-track duration fix; 160 JavaScript tests passed.
 - [Apfel MCP #16](https://github.com/Arthur-Ficial/apfel-mcp/pull/16) — bounded offline manual-page lookup.
 - [Splat Studio #170](https://github.com/CodeByKeegan/splat-studio/pull/170) — ZIP64 viewer diagnostics and API regression.
 
-Drafts: [Axios #11698](https://github.com/axios/axios/pull/11698) (rate-limit timer cleanup, full gate pending) · [Bilingual Invoice Evals #6](https://github.com/hassan-IG/bilingual-invoice-evals/pull/6) · [WT-Leeks #27](https://github.com/pixtolero/wt-leeks/pull/27)
+Drafts: [Axios #11698](https://github.com/axios/axios/pull/11698) (rate-limit timer cleanup, full gate pending) · [WT-Leeks #27](https://github.com/pixtolero/wt-leeks/pull/27)
 
 **Issue verification:** [Webpack #24753](https://github.com/webpack/webpack/issues/24753) — reproduced the reporter's HTML minifier example on current main; confirmed it already passes and avoided a redundant PR.
 
