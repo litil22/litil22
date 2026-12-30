@@ -1,39 +1,48 @@
-# Hi, I'm Litil
+# Litil Yadav
 
-I maintain a small, developing portfolio of open-source Python utilities focused on local-first workflows, data quality, and content tooling.
+**Open-source contributor · Developer tooling · AI & LLM infrastructure**
 
-## Projects
+I maintain practical, local-first tools for software quality, data validation and media workflows. My open-source work focuses on reproducible fixes, automated testing and maintainable interfaces.
 
-| Project | What it does | Checks |
-| --- | --- | --- |
-| [RenderGuard](https://github.com/litil22/RenderGuard) | Local video delivery quality checks, signal analysis and SRT bounds. [v0.1.0](https://github.com/litil22/RenderGuard/releases/tag/v0.1.0). | [GitHub Actions](https://github.com/litil22/RenderGuard/actions) |
-| [SubtitleLint](https://github.com/litil22/SubtitleLint) | Audits SRT subtitle structure, timing, overlaps and readability. | [GitHub Actions](https://github.com/litil22/SubtitleLint/actions) |
-| [TabularGuard](https://github.com/litil22/TabularGuard) | Checks CSV files for data-quality issues and potential spreadsheet formula prefixes. | [GitHub Actions](https://github.com/litil22/TabularGuard/actions) |
-| [RepoReady](https://github.com/litil22/RepoReady) | Checks local repositories for common open-source project files; supports JSON reporting and strict mode. | [GitHub Actions](https://github.com/litil22/RepoReady/actions) |
-| [Hindi Short Script Helper](https://github.com/litil22/hindi-short-script-helper) | Estimates narration time and flags long sentences in Hindi and Hinglish scripts. | [GitHub Actions](https://github.com/litil22/hindi-short-script-helper/actions) |
+---
 
-## Open-source contributions
+### Featured open-source projects
 
-These links show AI-assisted proposed changes and their live review status. Submission does not imply acceptance.
+| Project | Purpose | Release / CI |
+| :-- | :-- | :-- |
+| **[RenderGuard](https://github.com/litil22/RenderGuard)** | Video delivery QC, signal checks and subtitle bounds | [v0.1.0](https://github.com/litil22/RenderGuard/releases/tag/v0.1.0) · [CI](https://github.com/litil22/RenderGuard/actions) |
+| **[RepoReady](https://github.com/litil22/RepoReady)** | Repository readiness audits and structured CLI reports | [v0.2.0](https://github.com/litil22/RepoReady/releases/tag/v0.2.0) · [CI](https://github.com/litil22/RepoReady/actions) |
+| **[SubtitleLint](https://github.com/litil22/SubtitleLint)** | SRT structure, timing, overlap and readability checks | [v0.1.0](https://github.com/litil22/SubtitleLint/releases/tag/v0.1.0) · [CI](https://github.com/litil22/SubtitleLint/actions) |
+| **[TabularGuard](https://github.com/litil22/TabularGuard)** | CSV validation and spreadsheet formula risk reports | [CI](https://github.com/litil22/TabularGuard/actions) |
+| **[Hindi Short Script Helper](https://github.com/litil22/hindi-short-script-helper)** | Hindi/Hinglish narration timing and script checks | [CI](https://github.com/litil22/hindi-short-script-helper/actions) |
 
-- [AGY Anti-Drift #15](https://github.com/UnknownObject777/agy-anti-drift/pull/15): read-only telemetry report CLI with regression tests.
-- [Lockfile Lint #256](https://github.com/lirantal/lockfile-lint/pull/256): clear parser selection errors for in-memory lockfiles.
-- [Apfel MCP #16](https://github.com/Arthur-Ficial/apfel-mcp/pull/16): bounded offline manual-page lookup tool.
-- [Splat Studio #170](https://github.com/CodeByKeegan/splat-studio/pull/170): unsupported ZIP64 viewer warning and API regression.
-- [Licenseye #34](https://github.com/lirantal/licenseye/pull/34): deterministic CSV output for license counts.
-- [JudgeSense #60](https://github.com/rohithreddybc/judgeSense/pull/60): missing-directory diagnostics and regression tests.
-- [Bilingual Invoice Evals #6](https://github.com/hassan-IG/bilingual-invoice-evals/pull/6): regression coverage for bidirectional Unicode marks in invoice identifiers and amounts.
-- [WT-Leeks #27](https://github.com/pixtolero/wt-leeks/pull/27): manual entry button using the existing GTK editor flow.
+### Accepted upstream contributions
 
-## Development focus
+| Project | Contribution |
+| :-- | :-- |
+| [JudgeSense #60](https://github.com/rohithreddybc/judgeSense/pull/60) | **Merged** — precise submission-directory diagnostics and regression tests |
+| [AGY Anti-Drift #15](https://github.com/UnknownObject777/agy-anti-drift/pull/15) | **Merged** — read-only telemetry reporting CLI with 40 tests |
 
-- Python command-line tools and structured JSON output.
-- Regression testing, continuous integration and reproducible bug reports.
-- Local processing and clear documentation of limitations.
-- Small, reviewable changes and responsible collaboration.
+### Selected work under review
 
-## Project maturity
+- [GSA-TTS DevCrew #121](https://github.com/GSA-TTS/devCrew_s1/pull/121) — RICE score input validation for the US GSA's open-source agent tooling.
+- [Mycel #91](https://github.com/MycelLayer/Mycel/pull/91) — tracked-label validation; the project's first community PR, with independently reproduced tests acknowledged by the maintainer.
+- [Video64 #25](https://github.com/ShaelRiley/v64/pull/25) — video-track duration fix; 160 JavaScript tests passed.
+- [Lockfile Lint #256](https://github.com/lirantal/lockfile-lint/pull/256) — parser selection errors for in-memory lockfiles.
+- [Apfel MCP #16](https://github.com/Arthur-Ficial/apfel-mcp/pull/16) — bounded offline manual-page lookup.
+- [Splat Studio #170](https://github.com/CodeByKeegan/splat-studio/pull/170) — ZIP64 viewer diagnostics and API regression.
+- [Licenseye #34](https://github.com/lirantal/licenseye/pull/34) — deterministic CSV license-count exports.
 
-These are early-stage projects. AI assistance is used in development and contributions; test results and maintainer acceptance should be checked in the linked repositories. Independent usage, feedback and ongoing maintenance are the next priorities.
+Drafts: [Bilingual Invoice Evals #6](https://github.com/hassan-IG/bilingual-invoice-evals/pull/6) · [WT-Leeks #27](https://github.com/pixtolero/wt-leeks/pull/27)
 
-Feedback, reproducible bug reports and focused contributions are welcome through the relevant project issue tracker.
+### Technical focus
+
+**Languages used in projects and contributions:** Python · JavaScript · TypeScript
+
+**Areas:** command-line interfaces · software testing & CI · data quality · video tooling · AI agents & LLM evaluation · cloud infrastructure and machine-learning tooling
+
+**Approach:** reproducible evidence, focused changes, local-first processing and clear documentation.
+
+---
+
+Contributions use AI-assisted development where permitted; test results, provenance and review status are documented in the linked pull requests. Projects are early-stage and welcome feedback and reproducible issue reports.
