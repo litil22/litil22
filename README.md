@@ -25,6 +25,7 @@ Building practical open-source tools for software quality, data validation, glob
 | [AGY Anti-Drift #15](https://github.com/UnknownObject777/agy-anti-drift/pull/15) | **Merged** — read-only telemetry reporting CLI with 40 tests |
 | [Lockfile Lint #256](https://github.com/lirantal/lockfile-lint/pull/256) | **Merged** — parser-selection error handling for in-memory lockfiles |
 | [Licenseye #34](https://github.com/lirantal/licenseye/pull/34) | **Merged** — deterministic CSV license-count exports |
+| [CodeClone #76](https://github.com/Sanjays2402/codeclone/pull/76) | **Merged** — MinHash deduplication threshold correction, seven regressions and passing CI |
 
 ### Selected work under review
 
@@ -32,7 +33,6 @@ Building practical open-source tools for software quality, data validation, glob
 
 - [Alibaba MNN #5530](https://github.com/alibaba/MNN/pull/5530) — native ONNX Upsample channel-scaling validation; reproduced four cases and verified regression tests.
 
-- [CodeClone #76](https://github.com/Sanjays2402/codeclone/pull/76) — MinHash deduplication threshold correction; Python 3.11 and 3.12 fork CI passed.
 - [Cloudflare AI #713](https://github.com/cloudflare/ai/pull/713) — documented Workers AI error status mapping; 823 affected unit tests passed.
 - [Ansible Dispatcherd #235](https://github.com/ansible/dispatcherd/pull/235) — stale worker result handling; all nine fork CI jobs passed.
 - [GSA-TTS DevCrew #121](https://github.com/GSA-TTS/devCrew_s1/pull/121) — RICE score input validation for the US GSA's open-source agent tooling.
