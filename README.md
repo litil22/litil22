@@ -10,12 +10,24 @@ Building practical open-source tools for software quality, data validation, glob
 
 | Project | Purpose | Release / CI |
 | :-- | :-- | :-- |
-| **[TrendAtlas Observatory](https://github.com/litil22/TrendAtlas-Observatory)** | Global product signals, trade, historical food security, market prices, crop production and dated supply-use metrics; public research pilot | [Live dashboard](https://trendatlas-litil.buddingart256.chatgpt.site) · [v1.3.0 research pilot](https://github.com/litil22/TrendAtlas-Observatory/releases/tag/v1.3.0) · [CI](https://github.com/litil22/TrendAtlas-Observatory/actions) |
+| **[TrendAtlas Observatory](https://github.com/litil22/TrendAtlas-Observatory)** | Global product signals, trade, historical food security, market prices, crop production and dated supply-use metrics; public research pilot | [Live dashboard](https://trendatlas-litil.buddingart256.chatgpt.site) · [v1.4.0 research pilot](https://github.com/litil22/TrendAtlas-Observatory/releases/tag/v1.4.0) · [Full map](https://trendatlas-litil.buddingart256.chatgpt.site/map) · [CI](https://github.com/litil22/TrendAtlas-Observatory/actions) |
 | **[RenderGuard](https://github.com/litil22/RenderGuard)** | Video delivery QC, signal checks and subtitle bounds | [v0.1.0](https://github.com/litil22/RenderGuard/releases/tag/v0.1.0) · [CI](https://github.com/litil22/RenderGuard/actions) |
 | **[RepoReady](https://github.com/litil22/RepoReady)** | Repository readiness audits and structured CLI reports | [v0.2.0](https://github.com/litil22/RepoReady/releases/tag/v0.2.0) · [CI](https://github.com/litil22/RepoReady/actions) |
 | **[SubtitleLint](https://github.com/litil22/SubtitleLint)** | SRT structure, timing, overlap and readability checks | [v0.1.0](https://github.com/litil22/SubtitleLint/releases/tag/v0.1.0) · [CI](https://github.com/litil22/SubtitleLint/actions) |
 | **[TabularGuard](https://github.com/litil22/TabularGuard)** | CSV validation and spreadsheet formula risk reports | [v0.1.0](https://github.com/litil22/TabularGuard/releases/tag/v0.1.0) · [CI](https://github.com/litil22/TabularGuard/actions) |
 | **[Hindi Short Script Helper](https://github.com/litil22/hindi-short-script-helper)** | Hindi/Hinglish narration timing and script checks | [CI](https://github.com/litil22/hindi-short-script-helper/actions) |
+
+### Data quality and research toolkit
+
+| Project | Purpose |
+| :-- | :-- |
+| [EvidenceLedger](https://github.com/litil22/EvidenceLedger) | Offline SHA-256 provenance and integrity manifests |
+| [GeoCoverageAudit](https://github.com/litil22/GeoCoverageAudit) | Geographic coverage and GeoJSON validation |
+| [MarketSeriesAudit](https://github.com/litil22/MarketSeriesAudit) | Comparable commodity price-series validation |
+| [SourceFreshWatch](https://github.com/litil22/SourceFreshWatch) | Bounded RSS, Atom and JSON source freshness checks |
+| [QuietDocIndex](https://github.com/litil22/QuietDocIndex) | Local SQLite full-text indexing and document search |
+
+All five are MIT-licensed Python tools with install instructions, synthetic examples, regression suites and passing hosted CI.
 
 ### Accepted upstream contributions
 
