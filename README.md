@@ -2,7 +2,7 @@
 
 **Open-source contributor · Developer tooling · AI & LLM infrastructure**
 
-I maintain practical, local-first tools for software quality, data validation, open data intelligence and media workflows. My open-source work focuses on reproducible fixes, automated testing and maintainable interfaces.
+Building practical open-source tools for software quality, data validation, global market intelligence and media workflows. Focus: reproducible bug fixes, regression tests, reliable APIs and maintainable code.
 
 ---
 
@@ -48,4 +48,4 @@ Drafts: [Sunbird SERVE #326](https://github.com/Sunbird-Serve/sunbird-serve-ui/p
 
 ---
 
-Contributions use AI-assisted development where permitted; test results, provenance and review status are documented in the linked pull requests. Projects are early-stage and welcome feedback and reproducible issue reports.
+Feedback and reproducible issue reports are welcome. Linked PRs document test results, AI-assisted development where applicable, and upstream review status.
