@@ -28,6 +28,8 @@ Building practical open-source tools for software quality, data validation, glob
 
 ### Selected work under review
 
+- [Sunbird SERVE #326](https://github.com/Sunbird-Serve/sunbird-serve-ui/pull/326) — admin error handling; 45 regression tests and six rendered browser failure/retry cases verified.
+
 - [Alibaba MNN #5530](https://github.com/alibaba/MNN/pull/5530) — native ONNX Upsample channel-scaling validation; reproduced four cases and verified regression tests.
 
 - [CodeClone #76](https://github.com/Sanjays2402/codeclone/pull/76) — MinHash deduplication threshold correction; Python 3.11 and 3.12 fork CI passed.
@@ -39,7 +41,7 @@ Building practical open-source tools for software quality, data validation, glob
 - [Apfel MCP #16](https://github.com/Arthur-Ficial/apfel-mcp/pull/16) — bounded offline manual-page lookup.
 - [Splat Studio #170](https://github.com/CodeByKeegan/splat-studio/pull/170) — ZIP64 viewer diagnostics and API regression.
 
-Drafts: [Axios #11698](https://github.com/axios/axios/pull/11698) (rate-limit timer cleanup, full gate pending) · [Sunbird SERVE #326](https://github.com/Sunbird-Serve/sunbird-serve-ui/pull/326) (admin API error handling, manual QA pending) · [Bilingual Invoice Evals #6](https://github.com/hassan-IG/bilingual-invoice-evals/pull/6) · [WT-Leeks #27](https://github.com/pixtolero/wt-leeks/pull/27)
+Drafts: [Axios #11698](https://github.com/axios/axios/pull/11698) (rate-limit timer cleanup, full gate pending) · [Bilingual Invoice Evals #6](https://github.com/hassan-IG/bilingual-invoice-evals/pull/6) · [WT-Leeks #27](https://github.com/pixtolero/wt-leeks/pull/27)
 
 **Issue verification:** [Webpack #24753](https://github.com/webpack/webpack/issues/24753) — reproduced the reporter's HTML minifier example on current main; confirmed it already passes and avoided a redundant PR.
 
