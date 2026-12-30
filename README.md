@@ -28,13 +28,15 @@ Building practical open-source tools for software quality, data validation, glob
 
 ### Selected work under review
 
+- [Cloudflare AI #713](https://github.com/cloudflare/ai/pull/713) — documented Workers AI error status mapping; 823 affected unit tests passed.
+- [Ansible Dispatcherd #235](https://github.com/ansible/dispatcherd/pull/235) — stale worker result handling; all nine fork CI jobs passed.
 - [GSA-TTS DevCrew #121](https://github.com/GSA-TTS/devCrew_s1/pull/121) — RICE score input validation for the US GSA's open-source agent tooling.
 - [Mycel #91](https://github.com/MycelLayer/Mycel/pull/91) — tracked-label validation; the project's first community PR, with independently reproduced tests acknowledged by the maintainer.
 - [Video64 #25](https://github.com/ShaelRiley/v64/pull/25) — video-track duration fix; 160 JavaScript tests passed.
 - [Apfel MCP #16](https://github.com/Arthur-Ficial/apfel-mcp/pull/16) — bounded offline manual-page lookup.
 - [Splat Studio #170](https://github.com/CodeByKeegan/splat-studio/pull/170) — ZIP64 viewer diagnostics and API regression.
 
-Drafts: [Sunbird SERVE #326](https://github.com/Sunbird-Serve/sunbird-serve-ui/pull/326) (admin API error handling, manual QA pending) · [Bilingual Invoice Evals #6](https://github.com/hassan-IG/bilingual-invoice-evals/pull/6) · [WT-Leeks #27](https://github.com/pixtolero/wt-leeks/pull/27)
+Drafts: [Axios #11698](https://github.com/axios/axios/pull/11698) (rate-limit timer cleanup, full gate pending) · [Sunbird SERVE #326](https://github.com/Sunbird-Serve/sunbird-serve-ui/pull/326) (admin API error handling, manual QA pending) · [Bilingual Invoice Evals #6](https://github.com/hassan-IG/bilingual-invoice-evals/pull/6) · [WT-Leeks #27](https://github.com/pixtolero/wt-leeks/pull/27)
 
 **Issue verification:** [Webpack #24753](https://github.com/webpack/webpack/issues/24753) — reproduced the reporter's HTML minifier example on current main; confirmed it already passes and avoided a redundant PR.
 
