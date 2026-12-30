@@ -2,7 +2,7 @@
 
 **Open-source contributor · Developer tooling · AI & LLM infrastructure**
 
-I maintain practical, local-first tools for software quality, data validation and media workflows. My open-source work focuses on reproducible fixes, automated testing and maintainable interfaces.
+I maintain practical, local-first tools for software quality, data validation, open data intelligence and media workflows. My open-source work focuses on reproducible fixes, automated testing and maintainable interfaces.
 
 ---
 
@@ -10,6 +10,7 @@ I maintain practical, local-first tools for software quality, data validation an
 
 | Project | Purpose | Release / CI |
 | :-- | :-- | :-- |
+| **[TrendAtlas Observatory](https://github.com/litil22/TrendAtlas-Observatory)** | Global product signals, trade and historical food-security evidence; public research pilot | [Live dashboard](https://trendatlas-litil.buddingart256.chatgpt.site) · [v0.4.0](https://github.com/litil22/TrendAtlas-Observatory/releases/tag/v0.4.0) · [CI](https://github.com/litil22/TrendAtlas-Observatory/actions) |
 | **[RenderGuard](https://github.com/litil22/RenderGuard)** | Video delivery QC, signal checks and subtitle bounds | [v0.1.0](https://github.com/litil22/RenderGuard/releases/tag/v0.1.0) · [CI](https://github.com/litil22/RenderGuard/actions) |
 | **[RepoReady](https://github.com/litil22/RepoReady)** | Repository readiness audits and structured CLI reports | [v0.2.0](https://github.com/litil22/RepoReady/releases/tag/v0.2.0) · [CI](https://github.com/litil22/RepoReady/actions) |
 | **[SubtitleLint](https://github.com/litil22/SubtitleLint)** | SRT structure, timing, overlap and readability checks | [v0.1.0](https://github.com/litil22/SubtitleLint/releases/tag/v0.1.0) · [CI](https://github.com/litil22/SubtitleLint/actions) |
