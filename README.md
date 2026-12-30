@@ -38,7 +38,6 @@ All five are MIT-licensed Python tools with install instructions, synthetic exam
 | [Lockfile Lint #256](https://github.com/lirantal/lockfile-lint/pull/256) | **Merged** — parser-selection error handling for in-memory lockfiles |
 | [Licenseye #34](https://github.com/lirantal/licenseye/pull/34) | **Merged** — deterministic CSV license-count exports |
 | [CodeClone #76](https://github.com/Sanjays2402/codeclone/pull/76) | **Merged** — MinHash deduplication threshold correction, seven regressions and passing CI |
-
 | [Mycel #91](https://github.com/MycelLayer/Mycel/pull/91) | **Merged** — tracked-label validation, first community PR; seven tests independently verified by the maintainer |
 
 ### Selected work under review
