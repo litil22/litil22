@@ -10,7 +10,7 @@ Building practical open-source tools for software quality, data validation, glob
 
 | Project | Purpose | Release / CI |
 | :-- | :-- | :-- |
-| **[TrendAtlas Observatory](https://github.com/litil22/TrendAtlas-Observatory)** | Global product signals, trade, historical food-security indicators and market prices; public research pilot | [Live dashboard](https://trendatlas-litil.buddingart256.chatgpt.site) · [v0.6.0](https://github.com/litil22/TrendAtlas-Observatory/releases/tag/v0.6.0) · [CI](https://github.com/litil22/TrendAtlas-Observatory/actions) |
+| **[TrendAtlas Observatory](https://github.com/litil22/TrendAtlas-Observatory)** | Global product signals, trade, historical food-security indicators and market prices; public research pilot | [Live dashboard](https://trendatlas-litil.buddingart256.chatgpt.site) · [v0.7.0](https://github.com/litil22/TrendAtlas-Observatory/releases/tag/v0.7.0) · [CI](https://github.com/litil22/TrendAtlas-Observatory/actions) |
 | **[RenderGuard](https://github.com/litil22/RenderGuard)** | Video delivery QC, signal checks and subtitle bounds | [v0.1.0](https://github.com/litil22/RenderGuard/releases/tag/v0.1.0) · [CI](https://github.com/litil22/RenderGuard/actions) |
 | **[RepoReady](https://github.com/litil22/RepoReady)** | Repository readiness audits and structured CLI reports | [v0.2.0](https://github.com/litil22/RepoReady/releases/tag/v0.2.0) · [CI](https://github.com/litil22/RepoReady/actions) |
 | **[SubtitleLint](https://github.com/litil22/SubtitleLint)** | SRT structure, timing, overlap and readability checks | [v0.1.0](https://github.com/litil22/SubtitleLint/releases/tag/v0.1.0) · [CI](https://github.com/litil22/SubtitleLint/actions) |
@@ -28,6 +28,8 @@ Building practical open-source tools for software quality, data validation, glob
 
 ### Selected work under review
 
+- [Alibaba MNN #5530](https://github.com/alibaba/MNN/pull/5530) — native ONNX Upsample channel-scaling validation; reproduced four cases and verified regression tests.
+
 - [CodeClone #76](https://github.com/Sanjays2402/codeclone/pull/76) — MinHash deduplication threshold correction; Python 3.11 and 3.12 fork CI passed.
 - [Cloudflare AI #713](https://github.com/cloudflare/ai/pull/713) — documented Workers AI error status mapping; 823 affected unit tests passed.
 - [Ansible Dispatcherd #235](https://github.com/ansible/dispatcherd/pull/235) — stale worker result handling; all nine fork CI jobs passed.
@@ -43,7 +45,7 @@ Drafts: [Axios #11698](https://github.com/axios/axios/pull/11698) (rate-limit ti
 
 ### Technical focus
 
-**Languages used in projects and contributions:** Python · JavaScript · TypeScript
+**Languages used in projects and contributions:** Python · JavaScript · TypeScript · C++
 
 **Areas:** command-line interfaces · software testing & CI · data quality · video tooling · AI agents & LLM evaluation · cloud infrastructure and machine-learning tooling
 
