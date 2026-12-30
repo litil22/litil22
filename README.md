@@ -33,7 +33,9 @@ I maintain practical, local-first tools for software quality, data validation an
 - [Splat Studio #170](https://github.com/CodeByKeegan/splat-studio/pull/170) — ZIP64 viewer diagnostics and API regression.
 - [Licenseye #34](https://github.com/lirantal/licenseye/pull/34) — deterministic CSV license-count exports.
 
-Drafts: [Bilingual Invoice Evals #6](https://github.com/hassan-IG/bilingual-invoice-evals/pull/6) · [WT-Leeks #27](https://github.com/pixtolero/wt-leeks/pull/27)
+Drafts: [Sunbird SERVE #326](https://github.com/Sunbird-Serve/sunbird-serve-ui/pull/326) (admin API error handling, manual QA pending) · [Bilingual Invoice Evals #6](https://github.com/hassan-IG/bilingual-invoice-evals/pull/6) · [WT-Leeks #27](https://github.com/pixtolero/wt-leeks/pull/27)
+
+**Issue verification:** [Webpack #24753](https://github.com/webpack/webpack/issues/24753) — reproduced the reporter's HTML minifier example on current main; confirmed it already passes and avoided a redundant PR.
 
 ### Technical focus
 
