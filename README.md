@@ -39,8 +39,11 @@ All five are MIT-licensed Python tools with install instructions, synthetic exam
 | [Licenseye #34](https://github.com/lirantal/licenseye/pull/34) | **Merged** — deterministic CSV license-count exports |
 | [CodeClone #76](https://github.com/Sanjays2402/codeclone/pull/76) | **Merged** — MinHash deduplication threshold correction, seven regressions and passing CI |
 | [Mycel #91](https://github.com/MycelLayer/Mycel/pull/91) | **Merged** — tracked-label validation, first community PR; seven tests independently verified by the maintainer |
+| [Data Forge #12](https://github.com/Sanjays2402/data-forge/pull/12) | **Merged** — JSON Lines / NDJSON support with line-number errors; all 11 tests independently verified by the maintainer |
 
 ### Selected work under review
+
+- [OpenVidStudio #295](https://github.com/AnayDhawan/openvidstudio/pull/295) — dark brand palette extraction; 22 focused tests and 1,130 local checks passed (15 skipped), upstream CI pending.
 
 - [Sunbird SERVE #326](https://github.com/Sunbird-Serve/sunbird-serve-ui/pull/326) — admin error handling; 45 regression tests and six rendered browser failure/retry cases verified.
 
